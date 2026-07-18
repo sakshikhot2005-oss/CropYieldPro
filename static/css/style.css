@@ -1,0 +1,164 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.feature-box {
+    transition: transform 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Prediction result styling */
+#predictionResult {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.prediction-value {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 50vh;
+        text-align: center;
+    }
+    
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+/* Chart containers */
+.chart-container {
+    position: relative;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+/* Farming info cards */
+.info-card {
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-card .card-header {
+    font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .chart-container {
+        height: 250px !important;
+    }
+}
+/* Farming Info Page Specific Styles */
+.info-card {
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-card .card-header {
+    font-weight: 600;
+}
+
+.chart-container {
+    position: relative;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .chart-container {
+        height: 250px !important;
+    }
+}
+/* Farming Tips Page Specific Styles */
+.card-header h4 {
+    margin-bottom: 0;
+}
+
+.alert ul {
+    margin-bottom: 0;
+}
+
+.badge {
+    font-size: 0.9rem;
+    font-weight: normal;
+    padding: 0.35em 0.65em;
+}
+
+/* Weekly checklist cards */
+.week-card .card-header {
+    font-weight: 600;
+}
+
+.week-card .card-body {
+    padding: 0.75rem;
+}
+
+.week-card ul li {
+    padding: 0.25rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .farm-summary .col-md-2 {
+        margin-bottom: 1rem;
+    }
+    
+    .week-card {
+        margin-bottom: 1rem;
+    }
+}
